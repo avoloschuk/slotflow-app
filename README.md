@@ -1,3 +1,3 @@
-# imo-bot
+# slotflow-app
 
 Initial repository setup.
